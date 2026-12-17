@@ -112,10 +112,18 @@ python bot.py
 
 ## Скриншоты
 
-[Сюда вставить скриншот: главное меню после /start]
+Главное меню после `/start`:
 
-[Сюда вставить скриншот: загрузка world_save.json через /upload]
+![Главное меню](screenshots/menu.png)
 
-[Сюда вставить скриншот: /stats]
+Загрузка `world_save.json` через `/upload`:
 
-[Сюда вставить скриншот: /top]
+![Загрузка сохранения](screenshots/upload.png)
+
+Статистика `/stats`:
+
+![Статистика](screenshots/stats.png)
+
+Рейтинг `/top`:
+
+![Рейтинг](screenshots/top.png)
