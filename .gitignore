@@ -1,0 +1,16 @@
+# Секреты
+.env
+
+# Данные бота
+data/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Редакторы
+.vscode/
+.idea/
